@@ -1,9 +1,8 @@
-<!-- ===== HEADER BANNER ===== -->
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4B2A99,100:8368FF&height=200&section=header&text=Shaskia%20Putri%20Devi&fontSize=42&fontColor=ffffff&fontAlignY=50" width="100%" alt="Banner" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Playwrite+Cuba&weight=500&size=22&pause=1050&color=8368FF&center=true&vCenter=true&width=420&lines=I'm+a+Front-End+Dev;I'm+a+UI/UX+Designer" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://demolab.com" alt="Typing SVG" /></a>
 
 
 [![Instagram](https://img.shields.io/badge/Instagram-FF0069.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/shaskiapv)
@@ -19,7 +18,7 @@
 | | |
 |---|---|
 | 🌱 **Passion** | Programming & Design |
-| 💻 **Focus** | Front-End Development and UI/UX |
+| 💻 **Focus** | Full-Stack Developer |
 | 🎓 **Education** | Bachelor of Informatics Engineering, Universitas Teknologi Bandung |
 | 📍 **Based in** | Bandung, Indonesia |
 
