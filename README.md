@@ -1,41 +1,33 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4B2A99,100:8368FF&height=200&section=header&text=Shaskia%20Putri%20Devi&fontSize=42&fontColor=ffffff&fontAlignY=50" width="100%" alt="Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4B2A99,100:8368FF&height=180&section=header&text=Shaskia%20Putri%20Devi&fontSize=40&fontColor=ffffff&fontAlignY=45&desc=Full-Stack%20Developer&descSize=16&descAlignY=65" width="100%" alt="Banner" />
 
-<a href="https://git.io/typing-svg"><img src="https://demolab.com" alt="Typing SVG" /></a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=8368FF&center=true&vCenter=true&width=480&lines=Full-Stack+Developer;From+interface+to+API;Based+in+Bandung%2C+Indonesia" alt="Typing SVG" />
 
+<br><br>
 
-[![Instagram](https://img.shields.io/badge/Instagram-FF0069.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/shaskiapv)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/shaskiapv)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-4B2A99?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/shaskiapv)
+[![Instagram](https://img.shields.io/badge/Instagram-8368FF?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/shaskiapv)
 
 </div>
 
-<br>
+---
 
-<!-- ===== ABOUT ===== -->
 ## 🌙 About Me
+Informatics Engineering graduate from Universitas Teknologi Bandung with 5 months of internship experience building web applications and integrating with backend services. Skilled in React, TypeScript, and API Development. Seeking an IT Developer role where I can solve practical problems for users and businesses by building features from the interface to the API.
 
-| | |
-|---|---|
-| 🌱 **Passion** | Programming & Design |
-| 💻 **Focus** | Full-Stack Developer |
-| 🎓 **Education** | Bachelor of Informatics Engineering, Universitas Teknologi Bandung |
-| 📍 **Based in** | Bandung, Indonesia |
+---
 
-<br>
-
-<!-- ===== TECH STACK ===== -->
 ## 🛠️ Tech Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=react,ts,kotlin,figma,notion,premiere&theme=dark" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=react,ts,vite,mui,kotlin,figma,git&theme=dark" alt="Tech stack" />
 
 </div>
 
-<br>
+---
 
-<!-- ===== GITHUB STATS ===== -->
 ## 📊 GitHub Stats
 
 <div align="center">
@@ -44,5 +36,4 @@
 
 </div>
 
-<!-- ===== FOOTER ===== -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4B2A99,100:8368FF&height=200&section=footer" width="100%" alt="Footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4B2A99,100:8368FF&height=120&section=footer" width="100%" alt="Footer" />
