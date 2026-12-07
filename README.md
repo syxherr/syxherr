@@ -13,7 +13,7 @@
 <br>
 
 ## 🌙 About Me
-Informatics Engineering graduate from Universitas Teknologi Bandung with 5 months of internship experience building web applications and integrating with backend services. Skilled in React, TypeScript, and API Development. Seeking an IT Developer role where I can solve practical problems for users and businesses by building features from the interface to the API.
+Informatics Engineering graduate from Universitas Teknologi Bandung with experience in building web applications on both the frontend and the backend. Skilled in React, TypeScript, and API development with REST and gRPC. Looking for a Full-Stack Developer role where I can build web applications from the UI to the API and solve problems for users and companies. 
 
 <br>
 
